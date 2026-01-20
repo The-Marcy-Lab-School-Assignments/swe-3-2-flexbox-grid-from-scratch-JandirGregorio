@@ -1,7 +1,12 @@
 /* -------------------------------- */
 /* ---------- CSS Reset ----------- */
 /* -------------------------------- */
+:root {
+  --color-black: #000000;
+  --color-gray: #1e1e1e;
+  --color-green: #1db954;
 
+}
 * {
   margin: 0;
   padding: 0;
@@ -21,7 +26,7 @@ img {
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   color: #ffffff;
-  background-color: #1e1e1e;
+  background-color: var(--color-gray);
 }
 
 header figure {
@@ -31,27 +36,28 @@ header figure {
 nav {
   display: flex;
   gap: 30px;
-  padding: 30px;
 }
 nav>a {
   text-decoration: none;
   color: #ffffff;
-  transition: .5s;
+  transition: .2s;
 }
 
 nav>a:hover {
-  color: #1db954;
+  color: var(--color-green);
+  transform: scale(1.05);
 }
 
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #000000;
+  padding: 30px;
+  background-color: var(--color-black);
 }
 
 h1 {
-  color: #1db954;
+  color: var(--color-green);
   font-weight: bold;
 }
 
@@ -66,7 +72,7 @@ main {
 
 main h2 {
   font-size: 1.5rem;
-  color:#1db954
+  color: var(--color-green);
 }
 
 .playlist-section {
@@ -84,7 +90,7 @@ main h2 {
 .grid-play-item {
   display: flex;
   align-items: center;
-  background-color: #000000;
+  background-color: var(--color-black);
   border-radius: 4px;
   padding: 8px;
   gap: 15px;
@@ -112,7 +118,7 @@ main h2 {
   gap: 20px;
 }
 .album-item {
-  background-color: #000000;
+  background-color: var(--color-black);
   padding: 15px;
   border-radius: 8px;
   width: 180px;
@@ -138,5 +144,5 @@ footer {
 
 footer a {
   text-decoration: none;
-  color:#1db954
+  color: var(--color-green);
 }
